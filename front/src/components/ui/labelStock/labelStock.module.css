@@ -1,0 +1,9 @@
+.spanroot {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 14px;
+    color: #333;
+    background-color: #f2f2f2;
+    border-radius: 4px;
+    font-weight: 500;
+}
